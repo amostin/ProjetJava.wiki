@@ -1,0 +1,1 @@
+### B.4 Propreté du code : Présentation des éventuels outils de formatage de code, des conventions de codage respectées, et d’un exemple de refactoring de code prenant en compte les bonnes pratiques de programmation vues au cours (lisibilité, simplification, niveau d’imbrication raisonnable, conditions booléennes, choix des noms de variables,…)
