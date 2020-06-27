@@ -1,0 +1,1 @@
+### D.1 Conclusion sur le résultat obtenu (qualité du code, objectifs atteints, bugs résiduels)
