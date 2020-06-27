@@ -1,0 +1,1 @@
+### D.4 Bonus description des qualités de votre projet qui ne sont pas reprises dans la grille (ex : client réel, utilisation d’outils intéressants, mise à disposition de l’application sous forme d’un package installable ou exécutable, utilisation d’un socket ou de threads, …)
