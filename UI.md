@@ -1,0 +1,1 @@
+### A.7 Interface graphique : Explication de la structure des écrans de l’application
