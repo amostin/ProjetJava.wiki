@@ -1,0 +1,1 @@
+# A.2 Cahier des charges (idéalement, les besoins fonctionnels sont décrits sous forme de User Stories)
