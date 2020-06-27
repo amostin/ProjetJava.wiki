@@ -1,0 +1,1 @@
+### C.2 Manuel d’installation (explication brève de comment exécuter le programme)
