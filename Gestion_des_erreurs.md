@@ -1,0 +1,1 @@
+### B.1 Gestion des erreurs : Présentation de la manière dont les erreurs et les cas limites sont gérés dans le code (encapsulation, exception, programmation défensive, spécifications), avec éventuellement des exemples
