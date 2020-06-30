@@ -9,4 +9,4 @@
 
 **Utilisateurs**:
 * _L'employé_: chargé de l'enregistrement du client, de proposer des véhicules selon les contraintes du client, de lui fournir une indication du prix, un bon de réservation, un ticket de location et une facture.
-* _Le gérant_: peut consulter à tout moment l'état de chaque réservation et voir l'historique des réservations.
+* _Le gérant_: peut ajouter, voir et enlever les véhicules de l'application, consulter à tout moment l'état de chaque réservation et voir l'historique des réservations.
