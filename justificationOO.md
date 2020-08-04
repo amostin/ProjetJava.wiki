@@ -8,4 +8,6 @@
 * La classe `Voiture` du modèle implémente `Comparable` pour permettre d'utiliser la méthode `compareTo`
 * Les classes de la vue implémentent `ActionListener` pour permettre d'utiliser la méthode `actionPerformed()`
 
+*\* pour que les caractères soient plus lisible, je vous invite à visiter [cette page](https://github.com/amostin/ProjetJava/blob/master/RentacarDiagram.png)*
+
 ![diagramme uml complet](https://github.com/amostin/ProjetJava/blob/master/RentacarDiagram.png)
